@@ -40,8 +40,8 @@ detect_chimera = false
 [[classification_module]]
 name = "hmpv"
 version = "1.0"
-norm_score_minimum = 0.7
-score_minimum = 60
+norm_score_minimum = 1.0
+score_minimum = 100
 length_minimum = 25
 reference_sequences = "hmpv.fasta"
 detect_chimera = false
