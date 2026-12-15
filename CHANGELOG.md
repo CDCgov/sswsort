@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file. The format
 is roughly based on [Keep a Changelog], and this project tries to adheres to
 [Semantic Versioning].
 
-## [2.4.0-dev] - TBD
+## [2.4.0] - 2026-12-15
 
 ### Added
 
@@ -168,7 +168,7 @@ is roughly based on [Keep a Changelog], and this project tries to adheres to
 - Initial release after alternatives testing. Smith-Waterman gave the most sensitive results for this purose.
 
 <!-- Versions -->
-[2.4.0-dev]: https://github.com/CDCgov/sswsort/compare/v2.3.0...main
+[2.4.0]: https://github.com/CDCgov/sswsort/compare/v2.3.0...v2.4.0
 [2.3.0]: https://github.com/CDCgov/sswsort/compare/v2.2.6...v2.3.0
 [2.2.6]: https://github.com/CDCgov/sswsort/compare/v2.2.5...v2.2.6
 [2.2.5]: https://github.com/CDCgov/sswsort/compare/v2.2.4...v2.2.5
